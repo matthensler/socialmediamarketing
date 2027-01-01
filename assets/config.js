@@ -4,5 +4,5 @@ window.SITE={
  "leadEndpoint": "https://script.google.com/macros/s/AKfycbyg6fK5w1dxRySd6tF9pJrIch8mVWZkHkaXgXSM0kJDdOKHDAQFh_qNG0D54RdqrvqWJA/exec",
  "email": "hello@playbookgroup.net",
  "cc": "",
- "ga4": ""
+ "ga4": "G-L42F82XFBV"
 };

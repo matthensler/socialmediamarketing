@@ -12,7 +12,7 @@ Static site for thesocialmediamarketing.agency. Everything in this folder is wha
 7. IndexNow (Bing and others) runs by itself after each push. To send every page once: Actions > IndexNow > Run workflow.
 
 ## Search engines
-1079 of 1082 pages are open to search engines, including every city and city + service page. New posts live in `_dev/posts_YYYY_MM.py`.
+1108 of 1111 pages are open to search engines, including every city and city + service page. New posts live in `_dev/posts_YYYY_MM.py`.
 
 ## Before launch
 Have an attorney read the privacy and terms pages. Check the city pages for places you know.
