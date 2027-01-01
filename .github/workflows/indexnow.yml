@@ -1,0 +1,17 @@
+# Tells Bing and the other IndexNow engines which pages changed, a few minutes after each push.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap*.xml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - run: sleep 180   # let GitHub Pages finish deploying
+      - run: python3 .github/indexnow.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}

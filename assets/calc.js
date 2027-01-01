@@ -1,0 +1,1 @@
+window.CALC={o:{a:['pct1',function({reach,int,posts,click}){return int/reach*100}],b:['num',function({reach,int,posts,click}){return int*posts*52/12}],c:['num',function({reach,int,posts,click}){return int*posts*52/12*click/100}],d:['num',function({reach,int,posts,click}){return reach*posts*52/12}]},share:"{a} engagement, {b} interactions a month"};
